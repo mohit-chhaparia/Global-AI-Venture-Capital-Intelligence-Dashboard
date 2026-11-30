@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29T22:14:11+00:00",
-  "updated_at_ct": "2026-11-29 16:14 CT",
-  "source_updated_at": "Sun, 29 Nov 2026 00:02:31 +0000",
+  "updated_at": "2026-11-30T04:24:31+00:00",
+  "updated_at_ct": "2026-11-29 22:24 CT",
+  "source_updated_at": "Mon, 30 Nov 2026 00:02:32 +0000",
   "provider": "https://www.exchangerate-api.com",
   "fetched_live": true,
   "is_complete_update": true,
-  "last_complete_update": "2026-11-29 16:14 CT",
+  "last_complete_update": "2026-11-29 22:24 CT",
   "last_partial_update": "",
   "missing_live_currencies": [],
   "base_currency": "USD",
@@ -13,59 +13,59 @@
     "USD": 1,
     "USDC": 1,
     "AED": 0.27229407760381213,
-    "AUD": 0.6653382080446042,
-    "BRL": 0.1789892726359231,
-    "CAD": 0.7021140654510732,
-    "CHF": 1.1962838638054747,
-    "CNY": 0.14981291363345456,
-    "DKK": 0.14666279085798026,
-    "EUR": 1.0945254028400746,
-    "GBP": 1.3103927246995926,
-    "ILS": 0.3010648060058816,
-    "INR": 0.010759102216613909,
-    "JPY": 0.0062688999497359605,
-    "KRW": 0.0007487700829907708,
-    "RUB": 0.012173964047094591,
-    "SEK": 0.09756133730056755,
-    "SGD": 0.7747835835755178,
-    "TWD": 0.030323842566978773,
-    "ZAR": 0.05757946743829295
+    "AUD": 0.6645472041170029,
+    "BRL": 0.18041380793470752,
+    "CAD": 0.7017243472384691,
+    "CHF": 1.1954143903984316,
+    "CNY": 0.15006198310212032,
+    "DKK": 0.1465663175945536,
+    "EUR": 1.093714966942465,
+    "GBP": 1.3098554836444896,
+    "ILS": 0.3018446936608388,
+    "INR": 0.010734845819435063,
+    "JPY": 0.006267965713425248,
+    "KRW": 0.0007494670212120338,
+    "RUB": 0.012167759479509,
+    "SEK": 0.09745028159720623,
+    "SGD": 0.7747973904823889,
+    "TWD": 0.03033542117880777,
+    "ZAR": 0.05758049522911049
   },
   "nation_rates": [
     {
       "nation": "Australia",
       "currency": "AUD",
-      "usd_rate": 0.6653382080446042,
+      "usd_rate": 0.6645472041170029,
       "rate_source": "live"
     },
     {
       "nation": "Brazil",
       "currency": "BRL",
-      "usd_rate": 0.1789892726359231,
+      "usd_rate": 0.18041380793470752,
       "rate_source": "live"
     },
     {
       "nation": "Britain",
       "currency": "GBP",
-      "usd_rate": 1.3103927246995926,
+      "usd_rate": 1.3098554836444896,
       "rate_source": "live"
     },
     {
       "nation": "Canada",
       "currency": "CAD",
-      "usd_rate": 0.7021140654510732,
+      "usd_rate": 0.7017243472384691,
       "rate_source": "live"
     },
     {
       "nation": "China",
       "currency": "CNY",
-      "usd_rate": 0.14981291363345456,
+      "usd_rate": 0.15006198310212032,
       "rate_source": "live"
     },
     {
       "nation": "Denmark",
       "currency": "DKK",
-      "usd_rate": 0.14666279085798026,
+      "usd_rate": 0.1465663175945536,
       "rate_source": "live"
     },
     {
@@ -77,97 +77,97 @@
     {
       "nation": "Finland",
       "currency": "EUR",
-      "usd_rate": 1.0945254028400746,
+      "usd_rate": 1.093714966942465,
       "rate_source": "live"
     },
     {
       "nation": "France",
       "currency": "EUR",
-      "usd_rate": 1.0945254028400746,
+      "usd_rate": 1.093714966942465,
       "rate_source": "live"
     },
     {
       "nation": "Germany",
       "currency": "EUR",
-      "usd_rate": 1.0945254028400746,
+      "usd_rate": 1.093714966942465,
       "rate_source": "live"
     },
     {
       "nation": "India",
       "currency": "INR",
-      "usd_rate": 0.010759102216613909,
+      "usd_rate": 0.010734845819435063,
       "rate_source": "live"
     },
     {
       "nation": "Ireland",
       "currency": "EUR",
-      "usd_rate": 1.0945254028400746,
+      "usd_rate": 1.093714966942465,
       "rate_source": "live"
     },
     {
       "nation": "Israel",
       "currency": "ILS",
-      "usd_rate": 0.3010648060058816,
+      "usd_rate": 0.3018446936608388,
       "rate_source": "live"
     },
     {
       "nation": "Japan",
       "currency": "JPY",
-      "usd_rate": 0.0062688999497359605,
+      "usd_rate": 0.006267965713425248,
       "rate_source": "live"
     },
     {
       "nation": "Luxembourg",
       "currency": "EUR",
-      "usd_rate": 1.0945254028400746,
+      "usd_rate": 1.093714966942465,
       "rate_source": "live"
     },
     {
       "nation": "Netherlands",
       "currency": "EUR",
-      "usd_rate": 1.0945254028400746,
+      "usd_rate": 1.093714966942465,
       "rate_source": "live"
     },
     {
       "nation": "Portugal",
       "currency": "EUR",
-      "usd_rate": 1.0945254028400746,
+      "usd_rate": 1.093714966942465,
       "rate_source": "live"
     },
     {
       "nation": "Russia",
       "currency": "RUB",
-      "usd_rate": 0.012173964047094591,
+      "usd_rate": 0.012167759479509,
       "rate_source": "live"
     },
     {
       "nation": "Singapore",
       "currency": "SGD",
-      "usd_rate": 0.7747835835755178,
+      "usd_rate": 0.7747973904823889,
       "rate_source": "live"
     },
     {
       "nation": "South Korea",
       "currency": "KRW",
-      "usd_rate": 0.0007487700829907708,
+      "usd_rate": 0.0007494670212120338,
       "rate_source": "live"
     },
     {
       "nation": "Spain",
       "currency": "EUR",
-      "usd_rate": 1.0945254028400746,
+      "usd_rate": 1.093714966942465,
       "rate_source": "live"
     },
     {
       "nation": "Switzerland",
       "currency": "CHF",
-      "usd_rate": 1.1962838638054747,
+      "usd_rate": 1.1954143903984316,
       "rate_source": "live"
     },
     {
       "nation": "Taiwan",
       "currency": "TWD",
-      "usd_rate": 0.030323842566978773,
+      "usd_rate": 0.03033542117880777,
       "rate_source": "live"
     },
     {
