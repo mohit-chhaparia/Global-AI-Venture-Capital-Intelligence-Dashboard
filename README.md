@@ -115,7 +115,7 @@ Hiring and link coverage use qualified percentages to avoid misrepresentation:
 
 Rates are fetched from live market data during deployment and used to normalize non-USD deal amounts into USD-equivalent values for dashboard cards and filters.
 
-**Last Complete Update:** 2026-12-08 13:41 CT
+**Last Complete Update:** 2026-12-08 19:25 CT
 
 **Last Partial Update:** No partial update recorded
 
@@ -125,29 +125,29 @@ The most recent pipeline run refreshed every nation in the FX table with fresh l
 
 | Nation | Currency | USD per 1 unit of local currency |
 |--------|----------|----------------------------------|
-| Australia | AUD | 0.65847220 |
-| Brazil | BRL | 0.17565866 |
-| Britain | GBP | 1.29942695 |
-| Canada | CAD | 0.70241293 |
-| China | CNY | 0.14970725 |
-| Denmark | DKK | 0.14536487 |
+| Australia | AUD | 0.65743713 |
+| Brazil | BRL | 0.17454282 |
+| Britain | GBP | 1.30055417 |
+| Canada | CAD | 0.70171992 |
+| China | CNY | 0.14959004 |
+| Denmark | DKK | 0.14518829 |
 | Dubai | AED | 0.27229408 |
-| Finland | EUR | 1.08660692 |
-| France | EUR | 1.08660692 |
-| Germany | EUR | 1.08660692 |
-| India | INR | 0.01077392 |
-| Ireland | EUR | 1.08660692 |
-| Israel | ILS | 0.30284667 |
-| Japan | JPY | 0.00623608 |
-| Luxembourg | EUR | 1.08660692 |
-| Netherlands | EUR | 1.08660692 |
-| Portugal | EUR | 1.08660692 |
-| Russia | RUB | 0.01202368 |
-| Singapore | SGD | 0.77343349 |
-| South Korea | KRW | 0.00076173 |
-| Spain | EUR | 1.08660692 |
-| Switzerland | CHF | 1.17312924 |
-| Taiwan | TWD | 0.03031356 |
+| Finland | EUR | 1.08614781 |
+| France | EUR | 1.08614781 |
+| Germany | EUR | 1.08614781 |
+| India | INR | 0.01079051 |
+| Ireland | EUR | 1.08614781 |
+| Israel | ILS | 0.30604756 |
+| Japan | JPY | 0.00622425 |
+| Luxembourg | EUR | 1.08614781 |
+| Netherlands | EUR | 1.08614781 |
+| Portugal | EUR | 1.08614781 |
+| Russia | RUB | 0.01196970 |
+| Singapore | SGD | 0.77332044 |
+| South Korea | KRW | 0.00075821 |
+| Spain | EUR | 1.08614781 |
+| Switzerland | CHF | 1.16885379 |
+| Taiwan | TWD | 0.03033378 |
 | UAE | AED | 0.27229408 |
 | USA | USD | 1.00000000 |
 
